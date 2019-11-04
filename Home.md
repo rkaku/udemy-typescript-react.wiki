@@ -2,7 +2,7 @@
 [Anzei](http://slamdunk.get0ver.net/anzai/305)
 ```
 
-[Anzeistyled-components](https://www.styled-components.com/docs/basics)
+[styled-components](https://www.styled-components.com/docs/basics)
 
 [styled-componentsを使ったCSS設計](https://qiita.com/taneba/items/4547830b461d11a69a20)
 
