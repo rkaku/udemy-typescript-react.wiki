@@ -1,5 +1,13 @@
 # yarn add @material-ui/styles
 
+```js
+// Re-export with a default theme
+import { makeStyles } from '@material-ui/core/styles';
+
+// Original module with no default theme
+import { makeStyles } from '@material-ui/styles';
+```
+
 # Hook API
 
 ```jsx
