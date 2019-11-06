@@ -1,6 +1,8 @@
 [@material-ui/styles](https://material-ui.com/ja/styles/basics/)
 
+```
 yarn add @material-ui/core @material-ui/styles formik yup formik-material-ui styled-components
+```
 
 ### yarn add @material-ui/core
 
