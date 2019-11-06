@@ -1,6 +1,13 @@
 [@material-ui/styles](https://material-ui.com/ja/styles/basics/)
 
-### yarn add @material-ui/core @material-ui/styles
+##### yarn add @material-ui/core @material-ui/styles formik-material-ui
+ styled-components
+
+### yarn add @material-ui/styles
+
+### yarn add formik-material-ui
+
+### yarn add styled-components
 
 ```js
 // Re-export with a default theme
