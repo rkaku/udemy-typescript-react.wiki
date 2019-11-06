@@ -1,6 +1,6 @@
 [@material-ui/styles](https://material-ui.com/ja/styles/basics/)
 
-# yarn add @material-ui/styles
+# yarn add @material-ui/core @material-ui/styles
 
 ```js
 // Re-export with a default theme
