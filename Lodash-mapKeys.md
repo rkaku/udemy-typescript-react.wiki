@@ -47,7 +47,7 @@ data.reduce((prev, event) => {
   {"8":{"id":8,"title":"Let's have an event 8!","body":"This is the body for event 8."}},
   {"9":{"id":9,"title":"Let's have an event 9!","body":"This is the body for event 9."}},
   {"10":{"id":10,"title":"Let's have an event 10!","body":"This is the body for event 10."}}
-  ]
+]
 ```
 
 ```js
