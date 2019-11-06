@@ -1,3 +1,5 @@
+[Formik（というかYup）でemailがユニークかどうかとかpasswordが一致するかなどを検証する](https://qiita.com/zaburo/items/ffa9a5b0230bc6aa91d8)
+
 # yup.string
 - string.required
 - string.length
