@@ -49,3 +49,33 @@
 - yup.ref
 - yup.lazy
 - ValidationError
+
+# mixed
+- .clone(): Schema
+- .label(label: string): Schema
+- .meta(metadata: object): Schema
+- .describe(): SchemaDescription
+- .concat(schema: Schema)
+- .validate(value: any, options?: object): Promise<any, ValidationError>
+- .validateSync(value: any, options?: object): any
+- .validateAt(path: string, value: any, options?: object): Promise<any, ValidationError>
+- .validateSyncAt(path: string, value: any, options?: object): any
+- .isValid(value: any, options?: object): Promise<boolean>
+- .isValidSync(value: any, options?: object): boolean
+- .cast(value: any, options = {}): any
+- .isType(value: any): boolean
+- .strict(isStrict: boolean = false): Schema
+- .strip(stripField: boolean = true): Schema
+- .withMutation(builder: (current: Schema) => void): void
+- .default(value: any): Schema
+- .default(): Any
+- .nullable(isNullable: boolean = true): Schema
+- .required(message?: string | function): Schema
+- .notRequired(): Schema
+- .typeError(message: string): Schema
+- .oneOf(arrayOfValues: Array<any>, message?: string | function): Schema - Alias: equals
+- .notOneOf(arrayOfValues: Array<any>, message?: string | function)
+- .when(keys: string | Array<string>, builder: object | (value, schema) => Schema): Schema
+- .test(name: string, message: string | function, test: function): Schema
+- .test(options: object): Schema
+- .transform((currentValue: any, originalValue: any) => any): Schema
