@@ -1,6 +1,6 @@
 ```js
 data.reduce((prev, obj) => {
-	prev[obj.id] = obj
+  prev[obj.id] = obj
   return prev
 }, {})
 ```
@@ -30,7 +30,7 @@ data.reduce((prev, obj) => {
 
 ```js
 data.reduce((prev, event) => {
-	prev.push({[event.id]: event})
+  prev.push({[event.id]: event})
   return [...prev]
 }, [])
 ```
