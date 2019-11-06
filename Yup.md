@@ -2,6 +2,8 @@
 
 [ReactでFormik + Yupを使う最低限（reactstrapを添えて）](https://qiita.com/zaburo/items/61f3aa4cfb950a64f45e)
 
+[formik step by step (React Native)](https://qiita.com/zaburo/items/f7908237936881305faa)
+
 # yup.string
 - string.required
 - string.length
